@@ -1,0 +1,20 @@
+{
+  "name": "partiful",
+  "version": "0.1.0",
+  "description": "Unofficial CLI and library to manage guests on Partiful events you host: list, export, approve, check in, text blast",
+  "type": "module",
+  "bin": { "partiful": "dist/cli.js" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18.17" },
+  "keywords": ["partiful", "events", "rsvp", "guest-list", "cli", "unofficial"],
+  "license": "MIT",
+  "scripts": {
+    "build": "rm -rf dist && tsc && chmod +x dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.9.0" }
+}
