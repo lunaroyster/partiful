@@ -4,7 +4,10 @@ Unofficial library + CLI for managing guests on Partiful events you host. Partif
 public API; this calls the same private endpoints the partiful.com web app uses, with your own
 session. Endpoints can change without notice.
 
-> Not affiliated with or endorsed by Partiful.
+Courtesy of [bangerlore.com](https://bangerlore.com).
+
+> Not affiliated with or endorsed by Partiful. If you're from the Partiful team: we're happy to
+> relinquish the package name, just reach out to me at [x.com/itsarnavb](https://x.com/itsarnavb).
 
 ## Install
 
@@ -47,3 +50,7 @@ await p.approve(eventId, pending.filter(g => g.answers.length).map(g => g.id));
 | decline (exp.) | `updateGuestStatuses {toStatus: REJECTED}` (unverified)      |
 | check in       | `updateCheckInStatus`                                        |
 | text blast     | `createTextBlast`                                            |
+
+## License
+
+MIT

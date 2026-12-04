@@ -1,6 +1,6 @@
 {
   "name": "partiful",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Unofficial CLI and library to manage guests on Partiful events you host: list, export, approve, check in, text blast",
   "type": "module",
   "bin": {
